@@ -1,0 +1,18 @@
+authentication system
+chat with AI 
+Chat history
+message storage
+AI with internet research feature
+
+nodemailer wroks => the primary purpose of nodemailer is to send the email from nodejs application
+these need 4 things : client id, refresh token, google user, client secret
+
+transporter => communicate  between webs erver and smtp server
+
+Generative ai =content generate krna [text,code,image,audio,video]
+
+Ai Service Provider =  1.Training an LLM
+                       2.Hosting an LLM
+                       3.Provide APIS to access the LLM
+eg. openAi, microsoft, google, mistral, anthropic, etc
+                       
